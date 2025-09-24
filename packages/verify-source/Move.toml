@@ -1,11 +1,8 @@
 [package]
 name = "AftermathVerifySourceBug"
 edition = "2024"
-
-[dependencies]
+published-at = "0xeb4bc9cfdd9ecd4c2a7df8345006aa60a87d01c4849e96267614ee90849933b9"
+# upgrade-cap = "0x34fbf123bd1b6098e640d7894386e104b55e758067ebf7232f724e674eb93d03"
 
 [addresses]
-verify_source = "_"
-
-[dev-addresses]
-verify_source = "0x0"
+verify_source = "0xeb4bc9cfdd9ecd4c2a7df8345006aa60a87d01c4849e96267614ee90849933b9"
