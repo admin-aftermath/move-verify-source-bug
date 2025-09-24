@@ -1,0 +1,11 @@
+[package]
+name = "AftermathVerifySourceBug"
+edition = "2024"
+
+[dependencies]
+
+[addresses]
+verify_source = "_"
+
+[dev-addresses]
+verify_source = "0x0"
